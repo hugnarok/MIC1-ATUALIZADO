@@ -1,0 +1,554 @@
+ -- Copyright (C) 1991-2013 Altera Corporation
+ -- Your use of Altera Corporation's design tools, logic functions 
+ -- and other software and tools, and its AMPP partner logic 
+ -- functions, and any output files from any of the foregoing 
+ -- (including device programming or simulation files), and any 
+ -- associated documentation or information are expressly subject 
+ -- to the terms and conditions of the Altera Program License 
+ -- Subscription Agreement, Altera MegaCore Function License 
+ -- Agreement, or other applicable license agreement, including, 
+ -- without limitation, that your use is for the sole purpose of 
+ -- programming logic devices manufactured by Altera and sold by 
+ -- Altera or its authorized distributors.  Please refer to the 
+ -- applicable agreement for further details.
+ -- 
+ -- This is a Quartus II output file. It is for reporting purposes only, and is
+ -- not intended for use as a Quartus II input file. This file cannot be used
+ -- to make Quartus II pin assignments - for instructions on how to make pin
+ -- assignments, please see Quartus II help.
+ ---------------------------------------------------------------------------------
+
+
+
+ ---------------------------------------------------------------------------------
+ -- NC            : No Connect. This pin has no internal connection to the device.
+ -- DNU           : Do Not Use. This pin MUST NOT be connected.
+ -- VCCINT        : Dedicated power pin, which MUST be connected to VCC  (1.2V).
+ -- VCCIO         : Dedicated power pin, which MUST be connected to VCC
+ --                 of its bank.
+ --					Bank 1:		3.3V
+ --					Bank 2:		3.3V
+ --					Bank 3:		3.3V
+ --					Bank 4:		3.3V
+ --					Bank 5:		3.3V
+ --					Bank 6:		3.3V
+ --					Bank 7:		3.3V
+ --					Bank 8:		3.3V
+ -- GND           : Dedicated ground pin. Dedicated GND pins MUST be connected to GND.
+ --					It can also be used to report unused dedicated pins. The connection
+ --					on the board for unused dedicated pins depends on whether this will
+ --					be used in a future design. One example is device migration. When
+ --					using device migration, refer to the device pin-tables. If it is a
+ --					GND pin in the pin table or if it will not be used in a future design
+ --					for another purpose the it MUST be connected to GND. If it is an unused
+ --					dedicated pin, then it can be connected to a valid signal on the board
+ --					(low, high, or toggling) if that signal is required for a different
+ --					revision of the design.
+ -- GND+          : Unused input pin. It can also be used to report unused dual-purpose pins.
+ --					This pin should be connected to GND. It may also be connected  to a
+ --					valid signal  on the board  (low, high, or toggling)  if that signal
+ --					is required for a different revision of the design.
+ -- GND*          : Unused  I/O  pin. Connect each pin marked GND* directly to GND
+ --           	    or leave it unconnected.
+ -- RESERVED      : Unused I/O pin, which MUST be left unconnected.
+ -- RESERVED_INPUT    : Pin is tri-stated and should be connected to the board.
+ -- RESERVED_INPUT_WITH_WEAK_PULLUP    : Pin is tri-stated with internal weak pull-up resistor.
+ -- RESERVED_INPUT_WITH_BUS_HOLD       : Pin is tri-stated with bus-hold circuitry.
+ -- RESERVED_OUTPUT_DRIVEN_HIGH        : Pin is output driven high.
+ ---------------------------------------------------------------------------------
+
+
+
+ ---------------------------------------------------------------------------------
+ -- Pin directions (input, output or bidir) are based on device operating in user mode.
+ ---------------------------------------------------------------------------------
+
+Quartus II 64-Bit Version 13.0.1 Build 232 06/12/2013 Service Pack 1 SJ Web Edition
+CHIP  "registerbank"  ASSIGNED TO AN: EP2C35F484C6
+
+Pin Name/Usage               : Location  : Dir.   : I/O Standard      : Voltage : I/O Bank  : User Assignment
+-------------------------------------------------------------------------------------------------------------
+GND                          : A1        : gnd    :                   :         :           :                
+VCCIO3                       : A2        : power  :                   : 3.3V    : 3         :                
+MIR[30]                      : A3        : input  : 3.3-V LVTTL       :         : 3         : N              
+A_BUS[29]                    : A4        : output : 3.3-V LVTTL       :         : 3         : N              
+MIR[7]                       : A5        : input  : 3.3-V LVTTL       :         : 3         : N              
+ADDRESS[31]                  : A6        : output : 3.3-V LVTTL       :         : 3         : N              
+MIR[1]                       : A7        : input  : 3.3-V LVTTL       :         : 3         : N              
+OUT_MEM[29]                  : A8        : output : 3.3-V LVTTL       :         : 3         : N              
+PC[8]                        : A9        : output : 3.3-V LVTTL       :         : 3         : N              
+C_BUS[30]                    : A10       : output : 3.3-V LVTTL       :         : 3         : N              
+C_BUS[1]                     : A11       : output : 3.3-V LVTTL       :         : 3         : N              
+GND+                         : A12       :        :                   :         : 4         :                
+CLOCK                        : A13       : input  : 3.3-V LVTTL       :         : 4         : N              
+MIR[21]                      : A14       : input  : 3.3-V LVTTL       :         : 4         : N              
+OUT_MEM[6]                   : A15       : output : 3.3-V LVTTL       :         : 4         : N              
+MIR[3]                       : A16       : input  : 3.3-V LVTTL       :         : 4         : N              
+IN_MBR[1]                    : A17       : input  : 3.3-V LVTTL       :         : 4         : N              
+C_BUS[0]                     : A18       : output : 3.3-V LVTTL       :         : 4         : N              
+IN_MEM[1]                    : A19       : input  : 3.3-V LVTTL       :         : 4         : N              
+MIR[29]                      : A20       : input  : 3.3-V LVTTL       :         : 4         : N              
+VCCIO4                       : A21       : power  :                   : 3.3V    : 4         :                
+GND                          : A22       : gnd    :                   :         :           :                
+VCCIO1                       : AA1       : power  :                   : 3.3V    : 1         :                
+GND                          : AA2       : gnd    :                   :         :           :                
+GND*                         : AA3       :        :                   :         : 8         :                
+GND*                         : AA4       :        :                   :         : 8         :                
+MIR[26]                      : AA5       : input  : 3.3-V LVTTL       :         : 8         : N              
+ADDRESS[25]                  : AA6       : output : 3.3-V LVTTL       :         : 8         : N              
+OUT_MEM[13]                  : AA7       : output : 3.3-V LVTTL       :         : 8         : N              
+PC[17]                       : AA8       : output : 3.3-V LVTTL       :         : 8         : N              
+C_BUS[22]                    : AA9       : output : 3.3-V LVTTL       :         : 8         : N              
+C_BUS[23]                    : AA10      : output : 3.3-V LVTTL       :         : 8         : N              
+C_BUS[28]                    : AA11      : output : 3.3-V LVTTL       :         : 8         : N              
+MIR[20]                      : AA12      : input  : 3.3-V LVTTL       :         : 7         : N              
+C_BUS[14]                    : AA13      : output : 3.3-V LVTTL       :         : 7         : N              
+IN_MEM[4]                    : AA14      : input  : 3.3-V LVTTL       :         : 7         : N              
+PC[27]                       : AA15      : output : 3.3-V LVTTL       :         : 7         : N              
+IN_MEM[10]                   : AA16      : input  : 3.3-V LVTTL       :         : 7         : N              
+OUT_MEM[27]                  : AA17      : output : 3.3-V LVTTL       :         : 7         : N              
+IN_MEM[30]                   : AA18      : input  : 3.3-V LVTTL       :         : 7         : N              
+GND*                         : AA19      :        :                   :         : 7         :                
+MIR[33]                      : AA20      : input  : 3.3-V LVTTL       :         : 7         : N              
+GND                          : AA21      : gnd    :                   :         :           :                
+VCCIO6                       : AA22      : power  :                   : 3.3V    : 6         :                
+GND                          : AB1       : gnd    :                   :         :           :                
+VCCIO8                       : AB2       : power  :                   : 3.3V    : 8         :                
+GND*                         : AB3       :        :                   :         : 8         :                
+GND*                         : AB4       :        :                   :         : 8         :                
+GND*                         : AB5       :        :                   :         : 8         :                
+B_BUS[26]                    : AB6       : output : 3.3-V LVTTL       :         : 8         : N              
+ADDRESS[16]                  : AB7       : output : 3.3-V LVTTL       :         : 8         : N              
+A_BUS[17]                    : AB8       : output : 3.3-V LVTTL       :         : 8         : N              
+C_BUS[29]                    : AB9       : output : 3.3-V LVTTL       :         : 8         : N              
+C_BUS[18]                    : AB10      : output : 3.3-V LVTTL       :         : 8         : N              
+C_BUS[26]                    : AB11      : output : 3.3-V LVTTL       :         : 8         : N              
+C_BUS[24]                    : AB12      : output : 3.3-V LVTTL       :         : 7         : N              
+C_BUS[11]                    : AB13      : output : 3.3-V LVTTL       :         : 7         : N              
+MIR[4]                       : AB14      : input  : 3.3-V LVTTL       :         : 7         : N              
+OUT_MEM[7]                   : AB15      : output : 3.3-V LVTTL       :         : 7         : N              
+IN_MEM[7]                    : AB16      : input  : 3.3-V LVTTL       :         : 7         : N              
+OUT_MEM[24]                  : AB17      : output : 3.3-V LVTTL       :         : 7         : N              
+MIR[11]                      : AB18      : input  : 3.3-V LVTTL       :         : 7         : N              
+GND*                         : AB19      :        :                   :         : 7         :                
+MIR[25]                      : AB20      : input  : 3.3-V LVTTL       :         : 7         : N              
+VCCIO7                       : AB21      : power  :                   : 3.3V    : 7         :                
+GND                          : AB22      : gnd    :                   :         :           :                
+VCCIO2                       : B1        : power  :                   : 3.3V    : 2         :                
+GND                          : B2        : gnd    :                   :         :           :                
+GND*                         : B3        :        :                   :         : 3         :                
+MIR[24]                      : B4        : input  : 3.3-V LVTTL       :         : 3         : N              
+MIR[9]                       : B5        : input  : 3.3-V LVTTL       :         : 3         : N              
+A_BUS[1]                     : B6        : output : 3.3-V LVTTL       :         : 3         : N              
+IN_MBR[0]                    : B7        : input  : 3.3-V LVTTL       :         : 3         : N              
+OUT_MBR[2]                   : B8        : output : 3.3-V LVTTL       :         : 3         : N              
+A_BUS[0]                     : B9        : output : 3.3-V LVTTL       :         : 3         : N              
+MIR[2]                       : B10       : input  : 3.3-V LVTTL       :         : 3         : N              
+C_BUS[3]                     : B11       : output : 3.3-V LVTTL       :         : 3         : N              
+GND+                         : B12       :        :                   :         : 4         :                
+C_BUS[27]                    : B13       : output : 3.3-V LVTTL       :         : 4         : N              
+MIR[18]                      : B14       : input  : 3.3-V LVTTL       :         : 4         : N              
+C_BUS[9]                     : B15       : output : 3.3-V LVTTL       :         : 4         : N              
+IN_MEM[6]                    : B16       : input  : 3.3-V LVTTL       :         : 4         : N              
+IN_MBR[5]                    : B17       : input  : 3.3-V LVTTL       :         : 4         : N              
+PC[30]                       : B18       : output : 3.3-V LVTTL       :         : 4         : N              
+IN_MBR[7]                    : B19       : input  : 3.3-V LVTTL       :         : 4         : N              
+GND*                         : B20       :        :                   :         : 4         :                
+GND                          : B21       : gnd    :                   :         :           :                
+VCCIO5                       : B22       : power  :                   : 3.3V    : 5         :                
+A_BUS[25]                    : C1        : output : 3.3-V LVTTL       :         : 2         : N              
+ADDRESS[21]                  : C2        : output : 3.3-V LVTTL       :         : 2         : N              
+~nCSO~ / RESERVED_INPUT_WITH_WEAK_PULLUP : C3        : input  : 3.3-V LVTTL       :         : 2         : N              
+~ASDO~ / RESERVED_INPUT_WITH_WEAK_PULLUP : C4        : input  : 3.3-V LVTTL       :         : 2         : N              
+GND                          : C5        : gnd    :                   :         :           :                
+VCCIO3                       : C6        : power  :                   : 3.3V    : 3         :                
+MIR[5]                       : C7        : input  : 3.3-V LVTTL       :         : 3         : N              
+GND                          : C8        : gnd    :                   :         :           :                
+OUT_MEM[16]                  : C9        : output : 3.3-V LVTTL       :         : 3         : N              
+OUT_MEM[21]                  : C10       : output : 3.3-V LVTTL       :         : 3         : N              
+VCCIO3                       : C11       : power  :                   : 3.3V    : 3         :                
+VCCIO4                       : C12       : power  :                   : 3.3V    : 4         :                
+MIR[22]                      : C13       : input  : 3.3-V LVTTL       :         : 4         : N              
+OUT_MEM[5]                   : C14       : output : 3.3-V LVTTL       :         : 4         : N              
+GND                          : C15       : gnd    :                   :         :           :                
+IN_MEM[3]                    : C16       : input  : 3.3-V LVTTL       :         : 4         : N              
+GND*                         : C17       :        :                   :         : 4         :                
+GND*                         : C18       :        :                   :         : 4         :                
+A_BUS[8]                     : C19       : output : 3.3-V LVTTL       :         : 5         : N              
+IN_MBR[6]                    : C20       : input  : 3.3-V LVTTL       :         : 5         : N              
+PC[5]                        : C21       : output : 3.3-V LVTTL       :         : 5         : N              
+ADDRESS[10]                  : C22       : output : 3.3-V LVTTL       :         : 5         : N              
+IN_MEM[17]                   : D1        : input  : 3.3-V LVTTL       :         : 2         : N              
+A_BUS[30]                    : D2        : output : 3.3-V LVTTL       :         : 2         : N              
+C_BUS[31]                    : D3        : output : 3.3-V LVTTL       :         : 2         : N              
+N                            : D4        : output : 3.3-V LVTTL       :         : 2         : N              
+IN_MEM[21]                   : D5        : input  : 3.3-V LVTTL       :         : 2         : N              
+C_BUS[5]                     : D6        : output : 3.3-V LVTTL       :         : 2         : N              
+OUT_MBR[0]                   : D7        : output : 3.3-V LVTTL       :         : 3         : N              
+B_BUS[16]                    : D8        : output : 3.3-V LVTTL       :         : 3         : N              
+OUT_MEM[23]                  : D9        : output : 3.3-V LVTTL       :         : 3         : N              
+GND                          : D10       : gnd    :                   :         :           :                
+C_BUS[20]                    : D11       : output : 3.3-V LVTTL       :         : 3         : N              
+GND+                         : D12       :        :                   :         : 3         :                
+GND                          : D13       : gnd    :                   :         :           :                
+IN_MEM[19]                   : D14       : input  : 3.3-V LVTTL       :         : 4         : N              
+A_BUS[7]                     : D15       : output : 3.3-V LVTTL       :         : 4         : N              
+MIR[8]                       : D16       : input  : 3.3-V LVTTL       :         : 4         : N              
+VCCIO4                       : D17       : power  :                   : 3.3V    : 4         :                
+GND                          : D18       : gnd    :                   :         :           :                
+OUT_MEM[3]                   : D19       : output : 3.3-V LVTTL       :         : 5         : N              
+ADDRESS[7]                   : D20       : output : 3.3-V LVTTL       :         : 5         : N              
+B_BUS[1]                     : D21       : output : 3.3-V LVTTL       :         : 5         : N              
+IN_MBR[4]                    : D22       : input  : 3.3-V LVTTL       :         : 5         : N              
+IN_MEM[22]                   : E1        : input  : 3.3-V LVTTL       :         : 2         : N              
+B_BUS[0]                     : E2        : output : 3.3-V LVTTL       :         : 2         : N              
+IN_MEM[2]                    : E3        : input  : 3.3-V LVTTL       :         : 2         : N              
+A_BUS[2]                     : E4        : output : 3.3-V LVTTL       :         : 2         : N              
+VCCD_PLL3                    : E5        : power  :                   : 1.2V    :           :                
+VCCA_PLL3                    : E6        : power  :                   : 1.2V    :           :                
+A_BUS[5]                     : E7        : output : 3.3-V LVTTL       :         : 3         : N              
+B_BUS[5]                     : E8        : output : 3.3-V LVTTL       :         : 3         : N              
+OUT_MBR[3]                   : E9        : output : 3.3-V LVTTL       :         : 3         : N              
+VCCIO3                       : E10       : power  :                   : 3.3V    : 3         :                
+MIR[17]                      : E11       : input  : 3.3-V LVTTL       :         : 3         : N              
+GND+                         : E12       :        :                   :         : 3         :                
+VCCIO4                       : E13       : power  :                   : 3.3V    : 4         :                
+IN_MBR[2]                    : E14       : input  : 3.3-V LVTTL       :         : 4         : N              
+A_BUS[3]                     : E15       : output : 3.3-V LVTTL       :         : 4         : N              
+GNDA_PLL2                    : E16       : gnd    :                   :         :           :                
+GND_PLL2                     : E17       : gnd    :                   :         :           :                
+ADDRESS[0]                   : E18       : output : 3.3-V LVTTL       :         : 5         : N              
+PC[1]                        : E19       : output : 3.3-V LVTTL       :         : 5         : N              
+PC[6]                        : E20       : output : 3.3-V LVTTL       :         : 5         : N              
+OUT_MBR[1]                   : E21       : output : 3.3-V LVTTL       :         : 5         : N              
+OUT_MBR[4]                   : E22       : output : 3.3-V LVTTL       :         : 5         : N              
+B_BUS[2]                     : F1        : output : 3.3-V LVTTL       :         : 2         : N              
+ADDRESS[23]                  : F2        : output : 3.3-V LVTTL       :         : 2         : N              
+A_BUS[23]                    : F3        : output : 3.3-V LVTTL       :         : 2         : N              
+C_BUS[2]                     : F4        : output : 3.3-V LVTTL       :         : 2         : N              
+GND_PLL3                     : F5        : gnd    :                   :         :           :                
+GND_PLL3                     : F6        : gnd    :                   :         :           :                
+GNDA_PLL3                    : F7        : gnd    :                   :         :           :                
+OUT_MEM[17]                  : F8        : output : 3.3-V LVTTL       :         : 3         : N              
+B_BUS[4]                     : F9        : output : 3.3-V LVTTL       :         : 3         : N              
+C_BUS[6]                     : F10       : output : 3.3-V LVTTL       :         : 3         : N              
+PC[31]                       : F11       : output : 3.3-V LVTTL       :         : 3         : N              
+MIR[19]                      : F12       : input  : 3.3-V LVTTL       :         : 4         : N              
+A_BUS[11]                    : F13       : output : 3.3-V LVTTL       :         : 4         : N              
+PC[2]                        : F14       : output : 3.3-V LVTTL       :         : 4         : N              
+OUT_MEM[4]                   : F15       : output : 3.3-V LVTTL       :         : 4         : N              
+VCCA_PLL2                    : F16       : power  :                   : 1.2V    :           :                
+VCCD_PLL2                    : F17       : power  :                   : 1.2V    :           :                
+GND_PLL2                     : F18       : gnd    :                   :         :           :                
+GND                          : F19       : gnd    :                   :         :           :                
+OUT_MBR[6]                   : F20       : output : 3.3-V LVTTL       :         : 5         : N              
+IN_MEM[8]                    : F21       : input  : 3.3-V LVTTL       :         : 5         : N              
+ADDRESS[3]                   : F22       : output : 3.3-V LVTTL       :         : 5         : N              
+B_BUS[3]                     : G1        : output : 3.3-V LVTTL       :         : 2         : N              
+B_BUS[19]                    : G2        : output : 3.3-V LVTTL       :         : 2         : N              
+IN_MEM[23]                   : G3        : input  : 3.3-V LVTTL       :         : 2         : N              
+GND                          : G4        : gnd    :                   :         :           :                
+ADDRESS[5]                   : G5        : output : 3.3-V LVTTL       :         : 2         : N              
+ADDRESS[2]                   : G6        : output : 3.3-V LVTTL       :         : 2         : N              
+PC[3]                        : G7        : output : 3.3-V LVTTL       :         : 3         : N              
+VCCINT                       : G8        : power  :                   : 1.2V    :           :                
+VCCIO3                       : G9        : power  :                   : 3.3V    : 3         :                
+GND                          : G10       : gnd    :                   :         :           :                
+C_BUS[8]                     : G11       : output : 3.3-V LVTTL       :         : 3         : N              
+VCCINT                       : G12       : power  :                   : 1.2V    :           :                
+GND                          : G13       : gnd    :                   :         :           :                
+VCCIO4                       : G14       : power  :                   : 3.3V    : 4         :                
+GND                          : G15       : gnd    :                   :         :           :                
+MIR[10]                      : G16       : input  : 3.3-V LVTTL       :         : 4         : N              
+OUT_MBR[5]                   : G17       : output : 3.3-V LVTTL       :         : 5         : N              
+A_BUS[4]                     : G18       : output : 3.3-V LVTTL       :         : 5         : N              
+VCCIO5                       : G19       : power  :                   : 3.3V    : 5         :                
+Z                            : G20       : output : 3.3-V LVTTL       :         : 5         : N              
+OUT_MEM[1]                   : G21       : output : 3.3-V LVTTL       :         : 5         : N              
+OUT_MBR[7]                   : G22       : output : 3.3-V LVTTL       :         : 5         : N              
+PC[4]                        : H1        : output : 3.3-V LVTTL       :         : 2         : N              
+ADDRESS[29]                  : H2        : output : 3.3-V LVTTL       :         : 2         : N              
+B_BUS[30]                    : H3        : output : 3.3-V LVTTL       :         : 2         : N              
+A_BUS[19]                    : H4        : output : 3.3-V LVTTL       :         : 2         : N              
+IN_MEM[16]                   : H5        : input  : 3.3-V LVTTL       :         : 2         : N              
+A_BUS[20]                    : H6        : output : 3.3-V LVTTL       :         : 2         : N              
+PC[0]                        : H7        : output : 3.3-V LVTTL       :         : 3         : N              
+VCCINT                       : H8        : power  :                   : 1.2V    :           :                
+GND                          : H9        : gnd    :                   :         :           :                
+GND                          : H10       : gnd    :                   :         :           :                
+C_BUS[13]                    : H11       : output : 3.3-V LVTTL       :         : 3         : N              
+VCCINT                       : H12       : power  :                   : 1.2V    :           :                
+VCCINT                       : H13       : power  :                   : 1.2V    :           :                
+MIR[0]                       : H14       : input  : 3.3-V LVTTL       :         : 4         : N              
+OUT_MEM[2]                   : H15       : output : 3.3-V LVTTL       :         : 4         : N              
+ADDRESS[11]                  : H16       : output : 3.3-V LVTTL       :         : 5         : N              
+ADDRESS[14]                  : H17       : output : 3.3-V LVTTL       :         : 5         : N              
+A_BUS[12]                    : H18       : output : 3.3-V LVTTL       :         : 5         : N              
+B_BUS[8]                     : H19       : output : 3.3-V LVTTL       :         : 5         : N              
+GND                          : H20       : gnd    :                   :         :           :                
+PC[7]                        : H21       : output : 3.3-V LVTTL       :         : 5         : N              
+IN_MBR[3]                    : H22       : input  : 3.3-V LVTTL       :         : 5         : N              
+PC[29]                       : J1        : output : 3.3-V LVTTL       :         : 2         : N              
+OUT_MEM[9]                   : J2        : output : 3.3-V LVTTL       :         : 2         : N              
+ADDRESS[8]                   : J3        : output : 3.3-V LVTTL       :         : 2         : N              
+OUT_MEM[8]                   : J4        : output : 3.3-V LVTTL       :         : 2         : N              
+ADDRESS[22]                  : J5        : output : 3.3-V LVTTL       :         : 2         : N              
+OUT_MEM[31]                  : J6        : output : 3.3-V LVTTL       :         : 2         : N              
+VCCIO2                       : J7        : power  :                   : 3.3V    : 2         :                
+GND                          : J8        : gnd    :                   :         :           :                
+GND                          : J9        : gnd    :                   :         :           :                
+VCCINT                       : J10       : power  :                   : 1.2V    :           :                
+VCCINT                       : J11       : power  :                   : 1.2V    :           :                
+VCCINT                       : J12       : power  :                   : 1.2V    :           :                
+VCCINT                       : J13       : power  :                   : 1.2V    :           :                
+C_BUS[7]                     : J14       : output : 3.3-V LVTTL       :         : 4         : N              
+OUT_MEM[0]                   : J15       : output : 3.3-V LVTTL       :         : 5         : N              
+VCCIO5                       : J16       : power  :                   : 3.3V    : 5         :                
+ADDRESS[9]                   : J17       : output : 3.3-V LVTTL       :         : 5         : N              
+OUT_MEM[19]                  : J18       : output : 3.3-V LVTTL       :         : 5         : N              
+A_BUS[13]                    : J19       : output : 3.3-V LVTTL       :         : 5         : N              
+IN_MEM[9]                    : J20       : input  : 3.3-V LVTTL       :         : 5         : N              
+OUT_MEM[30]                  : J21       : output : 3.3-V LVTTL       :         : 5         : N              
+ADDRESS[28]                  : J22       : output : 3.3-V LVTTL       :         : 5         : N              
+nCE                          : K1        :        :                   :         : 2         :                
+TCK                          : K2        : input  :                   :         : 2         :                
+GND                          : K3        : gnd    :                   :         :           :                
+DATA0                        : K4        : input  :                   :         : 2         :                
+TDI                          : K5        : input  :                   :         : 2         :                
+TMS                          : K6        : input  :                   :         : 2         :                
+GND                          : K7        : gnd    :                   :         :           :                
+VCCINT                       : K8        : power  :                   : 1.2V    :           :                
+VCCINT                       : K9        : power  :                   : 1.2V    :           :                
+GND                          : K10       : gnd    :                   :         :           :                
+GND                          : K11       : gnd    :                   :         :           :                
+GND                          : K12       : gnd    :                   :         :           :                
+GND                          : K13       : gnd    :                   :         :           :                
+VCCINT                       : K14       : power  :                   : 1.2V    :           :                
+GND                          : K15       : gnd    :                   :         :           :                
+GND                          : K16       : gnd    :                   :         :           :                
+ADDRESS[30]                  : K17       : output : 3.3-V LVTTL       :         : 5         : N              
+B_BUS[9]                     : K18       : output : 3.3-V LVTTL       :         : 5         : N              
+GND                          : K19       : gnd    :                   :         :           :                
+B_BUS[7]                     : K20       : output : 3.3-V LVTTL       :         : 5         : N              
+B_BUS[12]                    : K21       : output : 3.3-V LVTTL       :         : 5         : N              
+B_BUS[17]                    : K22       : output : 3.3-V LVTTL       :         : 5         : N              
+GND+                         : L1        :        :                   :         : 2         :                
+GND+                         : L2        :        :                   :         : 2         :                
+VCCIO2                       : L3        : power  :                   : 3.3V    : 2         :                
+nCONFIG                      : L4        :        :                   :         : 2         :                
+TDO                          : L5        : output :                   :         : 2         :                
+DCLK                         : L6        :        :                   :         : 2         :                
+OUT_MEM[22]                  : L7        : output : 3.3-V LVTTL       :         : 2         : N              
+A_BUS[31]                    : L8        : output : 3.3-V LVTTL       :         : 2         : N              
+VCCINT                       : L9        : power  :                   : 1.2V    :           :                
+GND                          : L10       : gnd    :                   :         :           :                
+GND                          : L11       : gnd    :                   :         :           :                
+GND                          : L12       : gnd    :                   :         :           :                
+GND                          : L13       : gnd    :                   :         :           :                
+VCCINT                       : L14       : power  :                   : 1.2V    :           :                
+GND                          : L15       : gnd    :                   :         :           :                
+VCCINT                       : L16       : power  :                   : 1.2V    :           :                
+IN_MEM[31]                   : L17       : input  : 3.3-V LVTTL       :         : 5         : N              
+B_BUS[13]                    : L18       : output : 3.3-V LVTTL       :         : 5         : N              
+B_BUS[6]                     : L19       : output : 3.3-V LVTTL       :         : 5         : N              
+VCCIO5                       : L20       : power  :                   : 3.3V    : 5         :                
+GND+                         : L21       :        :                   :         : 5         :                
+LOAD                         : L22       : input  : 3.3-V LVTTL       :         : 5         : N              
+MIR[16]                      : M1        : input  : 3.3-V LVTTL       :         : 1         : N              
+MIR[23]                      : M2        : input  : 3.3-V LVTTL       :         : 1         : N              
+VCCIO1                       : M3        : power  :                   : 3.3V    : 1         :                
+GND                          : M4        : gnd    :                   :         :           :                
+OUT_MEM[11]                  : M5        : output : 3.3-V LVTTL       :         : 1         : N              
+IN_MEM[14]                   : M6        : input  : 3.3-V LVTTL       :         : 1         : N              
+C_BUS[15]                    : M7        : output : 3.3-V LVTTL       :         : 1         : N              
+PC[9]                        : M8        : output : 3.3-V LVTTL       :         : 1         : N              
+VCCINT                       : M9        : power  :                   : 1.2V    :           :                
+GND                          : M10       : gnd    :                   :         :           :                
+GND                          : M11       : gnd    :                   :         :           :                
+GND                          : M12       : gnd    :                   :         :           :                
+GND                          : M13       : gnd    :                   :         :           :                
+VCCINT                       : M14       : power  :                   : 1.2V    :           :                
+A_BUS[27]                    : M15       : output : 3.3-V LVTTL       :         : 6         : N              
+A_BUS[24]                    : M16       : output : 3.3-V LVTTL       :         : 6         : N              
+MSEL0                        : M17       :        :                   :         : 6         :                
+OUT_MEM[10]                  : M18       : output : 3.3-V LVTTL       :         : 6         : N              
+OUT_MEM[20]                  : M19       : output : 3.3-V LVTTL       :         : 6         : N              
+VCCIO6                       : M20       : power  :                   : 3.3V    : 6         :                
+GND+                         : M21       :        :                   :         : 6         :                
+GND+                         : M22       :        :                   :         : 6         :                
+PC[10]                       : N1        : output : 3.3-V LVTTL       :         : 1         : N              
+IN_MEM[29]                   : N2        : input  : 3.3-V LVTTL       :         : 1         : N              
+B_BUS[23]                    : N3        : output : 3.3-V LVTTL       :         : 1         : N              
+B_BUS[14]                    : N4        : output : 3.3-V LVTTL       :         : 1         : N              
+PC[19]                       : N5        : output : 3.3-V LVTTL       :         : 1         : N              
+PC[26]                       : N6        : output : 3.3-V LVTTL       :         : 1         : N              
+GND                          : N7        : gnd    :                   :         :           :                
+GND                          : N8        : gnd    :                   :         :           :                
+VCCINT                       : N9        : power  :                   : 1.2V    :           :                
+GND                          : N10       : gnd    :                   :         :           :                
+GND                          : N11       : gnd    :                   :         :           :                
+GND                          : N12       : gnd    :                   :         :           :                
+GND                          : N13       : gnd    :                   :         :           :                
+VCCINT                       : N14       : power  :                   : 1.2V    :           :                
+ADDRESS[26]                  : N15       : output : 3.3-V LVTTL       :         : 6         : N              
+GND                          : N16       : gnd    :                   :         :           :                
+MSEL1                        : N17       :        :                   :         : 6         :                
+CONF_DONE                    : N18       :        :                   :         : 6         :                
+GND                          : N19       : gnd    :                   :         :           :                
+nSTATUS                      : N20       :        :                   :         : 6         :                
+A_BUS[9]                     : N21       : output : 3.3-V LVTTL       :         : 6         : N              
+C_BUS[10]                    : N22       : output : 3.3-V LVTTL       :         : 6         : N              
+C_BUS[4]                     : P1        : output : 3.3-V LVTTL       :         : 1         : N              
+C_BUS[17]                    : P2        : output : 3.3-V LVTTL       :         : 1         : N              
+B_BUS[11]                    : P3        : output : 3.3-V LVTTL       :         : 1         : N              
+PC[12]                       : P4        : output : 3.3-V LVTTL       :         : 1         : N              
+PC[20]                       : P5        : output : 3.3-V LVTTL       :         : 1         : N              
+PC[11]                       : P6        : output : 3.3-V LVTTL       :         : 1         : N              
+VCCIO1                       : P7        : power  :                   : 3.3V    : 1         :                
+GND                          : P8        : gnd    :                   :         :           :                
+GND                          : P9        : gnd    :                   :         :           :                
+VCCINT                       : P10       : power  :                   : 1.2V    :           :                
+VCCINT                       : P11       : power  :                   : 1.2V    :           :                
+VCCINT                       : P12       : power  :                   : 1.2V    :           :                
+VCCINT                       : P13       : power  :                   : 1.2V    :           :                
+VCCINT                       : P14       : power  :                   : 1.2V    :           :                
+IN_MEM[28]                   : P15       : input  : 3.3-V LVTTL       :         : 6         : N              
+VCCIO6                       : P16       : power  :                   : 3.3V    : 6         :                
+MIR[15]                      : P17       : input  : 3.3-V LVTTL       :         : 6         : N              
+IN_MEM[18]                   : P18       : input  : 3.3-V LVTTL       :         : 6         : N              
+MIR[13]                      : P19       : input  : 3.3-V LVTTL       :         : 6         : N              
+MIR[12]                      : P20       : input  : 3.3-V LVTTL       :         : 6         : N              
+B_BUS[25]                    : P21       : output : 3.3-V LVTTL       :         : 6         : N              
+B_BUS[10]                    : P22       : output : 3.3-V LVTTL       :         : 6         : N              
+PC[22]                       : R1        : output : 3.3-V LVTTL       :         : 1         : N              
+ADDRESS[17]                  : R2        : output : 3.3-V LVTTL       :         : 1         : N              
+GND                          : R3        : gnd    :                   :         :           :                
+PC[15]                       : R4        : output : 3.3-V LVTTL       :         : 1         : N              
+ADDRESS[4]                   : R5        : output : 3.3-V LVTTL       :         : 1         : N              
+ADDRESS[15]                  : R6        : output : 3.3-V LVTTL       :         : 1         : N              
+PC[24]                       : R7        : output : 3.3-V LVTTL       :         : 1         : N              
+PC[16]                       : R8        : output : 3.3-V LVTTL       :         : 1         : N              
+GND                          : R9        : gnd    :                   :         :           :                
+VCCINT                       : R10       : power  :                   : 1.2V    :           :                
+C_BUS[21]                    : R11       : output : 3.3-V LVTTL       :         : 8         : N              
+VCCINT                       : R12       : power  :                   : 1.2V    :           :                
+GND                          : R13       : gnd    :                   :         :           :                
+OUT_MEM[18]                  : R14       : output : 3.3-V LVTTL       :         : 7         : N              
+PC[28]                       : R15       : output : 3.3-V LVTTL       :         : 7         : N              
+IN_MEM[15]                   : R16       : input  : 3.3-V LVTTL       :         : 7         : N              
+A_BUS[26]                    : R17       : output : 3.3-V LVTTL       :         : 6         : N              
+ADDRESS[24]                  : R18       : output : 3.3-V LVTTL       :         : 6         : N              
+ADDRESS[27]                  : R19       : output : 3.3-V LVTTL       :         : 6         : N              
+IN_MEM[24]                   : R20       : input  : 3.3-V LVTTL       :         : 6         : N              
+A_BUS[10]                    : R21       : output : 3.3-V LVTTL       :         : 6         : N              
+IN_MEM[5]                    : R22       : input  : 3.3-V LVTTL       :         : 6         : N              
+OUT_MEM[14]                  : T1        : output : 3.3-V LVTTL       :         : 1         : N              
+PC[25]                       : T2        : output : 3.3-V LVTTL       :         : 1         : N              
+B_BUS[29]                    : T3        : output : 3.3-V LVTTL       :         : 1         : N              
+VCCIO1                       : T4        : power  :                   : 3.3V    : 1         :                
+B_BUS[15]                    : T5        : output : 3.3-V LVTTL       :         : 1         : N              
+PC[13]                       : T6        : output : 3.3-V LVTTL       :         : 1         : N              
+B_BUS[20]                    : T7        : output : 3.3-V LVTTL       :         : 8         : N              
+B_BUS[18]                    : T8        : output : 3.3-V LVTTL       :         : 8         : N              
+VCCIO8                       : T9        : power  :                   : 3.3V    : 8         :                
+GND                          : T10       : gnd    :                   :         :           :                
+C_BUS[16]                    : T11       : output : 3.3-V LVTTL       :         : 8         : N              
+VCCINT                       : T12       : power  :                   : 1.2V    :           :                
+GND                          : T13       : gnd    :                   :         :           :                
+VCCIO7                       : T14       : power  :                   : 3.3V    : 7         :                
+VCCINT                       : T15       : power  :                   : 1.2V    :           :                
+IN_MEM[11]                   : T16       : input  : 3.3-V LVTTL       :         : 7         : N              
+GND_PLL4                     : T17       : gnd    :                   :         :           :                
+GND*                         : T18       :        :                   :         : 6         :                
+VCCIO6                       : T19       : power  :                   : 3.3V    : 6         :                
+GND                          : T20       : gnd    :                   :         :           :                
+A_BUS[15]                    : T21       : output : 3.3-V LVTTL       :         : 6         : N              
+C_BUS[12]                    : T22       : output : 3.3-V LVTTL       :         : 6         : N              
+PC[23]                       : U1        : output : 3.3-V LVTTL       :         : 1         : N              
+ADDRESS[20]                  : U2        : output : 3.3-V LVTTL       :         : 1         : N              
+B_BUS[21]                    : U3        : output : 3.3-V LVTTL       :         : 1         : N              
+GND*                         : U4        :        :                   :         : 1         :                
+GND_PLL1                     : U5        : gnd    :                   :         :           :                
+VCCD_PLL1                    : U6        : power  :                   : 1.2V    :           :                
+VCCA_PLL1                    : U7        : power  :                   : 1.2V    :           :                
+A_BUS[21]                    : U8        : output : 3.3-V LVTTL       :         : 8         : N              
+PC[18]                       : U9        : output : 3.3-V LVTTL       :         : 8         : N              
+A_BUS[6]                     : U10       : output : 3.3-V LVTTL       :         : 8         : N              
+GND+                         : U11       :        :                   :         : 8         :                
+GND+                         : U12       :        :                   :         : 8         :                
+OUT_MEM[25]                  : U13       : output : 3.3-V LVTTL       :         : 7         : N              
+OUT_MEM[12]                  : U14       : output : 3.3-V LVTTL       :         : 7         : N              
+GND*                         : U15       :        :                   :         : 7         :                
+VCCA_PLL4                    : U16       : power  :                   : 1.2V    :           :                
+VCCD_PLL4                    : U17       : power  :                   : 1.2V    :           :                
+MIR[28]                      : U18       : input  : 3.3-V LVTTL       :         : 6         : N              
+IN_MEM[0]                    : U19       : input  : 3.3-V LVTTL       :         : 6         : N              
+IN_MEM[27]                   : U20       : input  : 3.3-V LVTTL       :         : 6         : N              
+IN_MEM[25]                   : U21       : input  : 3.3-V LVTTL       :         : 6         : N              
+IN_MEM[26]                   : U22       : input  : 3.3-V LVTTL       :         : 6         : N              
+B_BUS[28]                    : V1        : output : 3.3-V LVTTL       :         : 1         : N              
+B_BUS[31]                    : V2        : output : 3.3-V LVTTL       :         : 1         : N              
+GND                          : V3        : gnd    :                   :         :           :                
+GND*                         : V4        :        :                   :         : 1         :                
+GND_PLL1                     : V5        : gnd    :                   :         :           :                
+GND                          : V6        : gnd    :                   :         :           :                
+GNDA_PLL1                    : V7        : gnd    :                   :         :           :                
+OUT_MEM[26]                  : V8        : output : 3.3-V LVTTL       :         : 8         : N              
+A_BUS[16]                    : V9        : output : 3.3-V LVTTL       :         : 8         : N              
+VCCIO8                       : V10       : power  :                   : 3.3V    : 8         :                
+C_BUS[25]                    : V11       : output : 3.3-V LVTTL       :         : 8         : N              
+MIR[34]                      : V12       : input  : 3.3-V LVTTL       :         : 7         : N              
+VCCIO7                       : V13       : power  :                   : 3.3V    : 7         :                
+B_BUS[24]                    : V14       : output : 3.3-V LVTTL       :         : 7         : N              
+A_BUS[14]                    : V15       : output : 3.3-V LVTTL       :         : 7         : N              
+GNDA_PLL4                    : V16       : gnd    :                   :         :           :                
+GND                          : V17       : gnd    :                   :         :           :                
+GND_PLL4                     : V18       : gnd    :                   :         :           :                
+GND*                         : V19       :        :                   :         : 6         :                
+ADDRESS[19]                  : V20       : output : 3.3-V LVTTL       :         : 6         : N              
+PC[14]                       : V21       : output : 3.3-V LVTTL       :         : 6         : N              
+OUT_MEM[15]                  : V22       : output : 3.3-V LVTTL       :         : 6         : N              
+GND*                         : W1        :        :                   :         : 1         :                
+MIR[6]                       : W2        : input  : 3.3-V LVTTL       :         : 1         : N              
+GND*                         : W3        :        :                   :         : 1         :                
+GND*                         : W4        :        :                   :         : 1         :                
+GND*                         : W5        :        :                   :         : 1         :                
+VCCIO8                       : W6        : power  :                   : 3.3V    : 8         :                
+OUT_MEM[28]                  : W7        : output : 3.3-V LVTTL       :         : 8         : N              
+ADDRESS[18]                  : W8        : output : 3.3-V LVTTL       :         : 8         : N              
+PC[21]                       : W9        : output : 3.3-V LVTTL       :         : 8         : N              
+GND                          : W10       : gnd    :                   :         :           :                
+C_BUS[19]                    : W11       : output : 3.3-V LVTTL       :         : 8         : N              
+MIR[35]                      : W12       : input  : 3.3-V LVTTL       :         : 7         : N              
+GND                          : W13       : gnd    :                   :         :           :                
+B_BUS[27]                    : W14       : output : 3.3-V LVTTL       :         : 7         : N              
+IN_MEM[20]                   : W15       : input  : 3.3-V LVTTL       :         : 7         : N              
+MIR[14]                      : W16       : input  : 3.3-V LVTTL       :         : 7         : N              
+VCCIO7                       : W17       : power  :                   : 3.3V    : 7         :                
+GND*                         : W18       :        :                   :         : 6         :                
+GND                          : W19       : gnd    :                   :         :           :                
+~LVDS150p/nCEO~              : W20       : output : 3.3-V LVTTL       :         : 6         : N              
+ADDRESS[13]                  : W21       : output : 3.3-V LVTTL       :         : 6         : N              
+IN_MEM[12]                   : W22       : input  : 3.3-V LVTTL       :         : 6         : N              
+GND*                         : Y1        :        :                   :         : 1         :                
+GND*                         : Y2        :        :                   :         : 1         :                
+GND*                         : Y3        :        :                   :         : 1         :                
+GND*                         : Y4        :        :                   :         : 1         :                
+GND*                         : Y5        :        :                   :         : 8         :                
+MIR[31]                      : Y6        : input  : 3.3-V LVTTL       :         : 8         : N              
+A_BUS[28]                    : Y7        : output : 3.3-V LVTTL       :         : 8         : N              
+GND                          : Y8        : gnd    :                   :         :           :                
+B_BUS[22]                    : Y9        : output : 3.3-V LVTTL       :         : 8         : N              
+A_BUS[22]                    : Y10       : output : 3.3-V LVTTL       :         : 8         : N              
+VCCIO8                       : Y11       : power  :                   : 3.3V    : 8         :                
+VCCIO7                       : Y12       : power  :                   : 3.3V    : 7         :                
+ADDRESS[1]                   : Y13       : output : 3.3-V LVTTL       :         : 7         : N              
+IN_MEM[13]                   : Y14       : input  : 3.3-V LVTTL       :         : 7         : N              
+GND                          : Y15       : gnd    :                   :         :           :                
+ADDRESS[6]                   : Y16       : output : 3.3-V LVTTL       :         : 7         : N              
+GND*                         : Y17       :        :                   :         : 7         :                
+GND*                         : Y18       :        :                   :         : 6         :                
+MIR[27]                      : Y19       : input  : 3.3-V LVTTL       :         : 6         : N              
+MIR[32]                      : Y20       : input  : 3.3-V LVTTL       :         : 6         : N              
+A_BUS[18]                    : Y21       : output : 3.3-V LVTTL       :         : 6         : N              
+ADDRESS[12]                  : Y22       : output : 3.3-V LVTTL       :         : 6         : N              
